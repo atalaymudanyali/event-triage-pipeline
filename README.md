@@ -1,8 +1,8 @@
 # Event-Driven AI Triage Pipeline
 
-An event-driven microservices pipeline where an AI agent consumes support ticket events from a message broker (Redpanda), classifies and triages them using an LLM (Gemini), and writes structured decisions to a database (Postgres). Includes a React dashboard, Prometheus metrics, and a Grafana dashboard for real-time observability.
+An event-driven microservices pipeline where a consumer reads support ticket events from a message broker (Redpanda), triages them with a fixed three-step LLM pipeline (Gemini), and writes structured decisions to a database (Postgres). Includes a React dashboard, Prometheus metrics, and a Grafana dashboard for real-time observability.
 
-Demonstrates the event-driven architecture pattern used by companies like Trendyol and Hepsiburada, extended with an AI agent as the consumer.
+Demonstrates the event-driven architecture pattern used by companies like Trendyol and Hepsiburada, extended with an LLM pipeline in the consumer.
 
 > **All event data is synthetic and clearly labeled as such.** The project demonstrates the architecture pattern, not real customer data processing.
 
@@ -115,9 +115,9 @@ Two data paths feed the same AI pipeline:
 - **Kafka path** (autonomous): producer → Redpanda → consumer → Postgres
 - **API path** (interactive): frontend → `/api/tickets` → `triage_ticket()` → Postgres
 
-## AI Agent Pipeline
+## LLM Pipeline
 
-The consumer runs a 3-step agent for each support ticket:
+The consumer runs three fixed LLM steps for each support ticket:
 
 1. **Classify** — determines ticket category (7 types) and detects language
 2. **Assess Urgency** — assigns urgency level and suggests an action
@@ -202,7 +202,7 @@ The reply check is a separate step by hand: `python3 eval/review.py`.
 **GitHub Actions** runs lint and tests on every push and pull request to `main`:
 
 - **Lint** — `ruff check` on all Python source and test files
-- **Tests** — 56 unit tests via pytest (models, API endpoints, agent prompts, metrics)
+- **Tests** — 56 unit tests via pytest (models, API endpoints, prompts, metrics)
 
 A local **pre-push git hook** (`scripts/pre-push`) runs the same checks before allowing a push, so broken code never reaches the remote.
 
@@ -214,7 +214,7 @@ src/triage_pipeline/
 ├── models.py      # domain models (events, triage results, intermediate models)
 ├── producer.py    # synthetic event generator + Kafka producer
 ├── consumer.py    # Kafka consumer + retry/DLT + metrics instrumentation
-├── agent.py       # 3-step LLM agent (classify → urgency → draft)
+├── agent.py       # 3-step LLM pipeline (classify → urgency → draft)
 ├── llm.py         # original V0 single-call implementation
 ├── db.py          # Postgres persistence and query helpers
 ├── api.py         # FastAPI REST API + HTTP metrics + SPA serving
@@ -290,7 +290,7 @@ scripts/
 ## Version Roadmap
 
 - **V0** — Core pipeline: produce → consume → triage → store
-- **V1** — Multi-step agent, retry/DLT, FastAPI API
+- **V1** — Multi-step LLM pipeline, retry/DLT, FastAPI API
 - **V2** — Prometheus + Grafana observability
 - **V3** — React frontend dashboard
 - **V4** (current) — Kubernetes deployment via kind

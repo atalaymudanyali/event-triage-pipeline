@@ -1,7 +1,7 @@
 [project]
 name = "triage-pipeline"
 version = "0.1.0"
-description = "Event-driven AI triage pipeline — an LLM agent that consumes support ticket events from Redpanda, classifies and triages them, and writes decisions to Postgres."
+description = "Event-driven AI triage pipeline — a fixed three-step LLM pipeline that consumes support ticket events from Redpanda, classifies and triages them, and writes decisions to Postgres."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
