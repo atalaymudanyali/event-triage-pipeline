@@ -1,10 +1,11 @@
+from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env")
 
-    gemini_api_key: str = ""
+    gemini_api_key: str = Field(default="", repr=False)  # keep the key out of logs and errors
     gemini_model: str = "gemini-3.6-flash"
 
     kafka_bootstrap_servers: str = "localhost:19092"
