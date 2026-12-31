@@ -1,0 +1,182 @@
+[
+  {
+    "id": "P001",
+    "language": "tr",
+    "difficulty": "difficult",
+    "customer_name": "Ayşe Yılmaz",
+    "customer_email": "ayse.yilmaz@example.com",
+    "subject": "İptal ettiğim sipariş",
+    "message": "Siparişimi iptal etmiştim, onay maili de geldi. Bugün yine de 510 TL çekilmiş."
+  },
+  {
+    "id": "P002",
+    "language": "tr",
+    "difficulty": "clear",
+    "customer_name": "Mehmet Kaya",
+    "customer_email": "mehmet.kaya@example.com",
+    "subject": "Tablet kırık geldi",
+    "message": "14.000 TL'lik tabletin köşesi ezik, ekranı çatlak. Sipariş 112390."
+  },
+  {
+    "id": "P003",
+    "language": "en",
+    "difficulty": "clear",
+    "customer_name": "Emma Clark",
+    "customer_email": "emma.clark@example.com",
+    "subject": "Running late",
+    "message": "My parcel (#112633) was due yesterday. Any news?"
+  },
+  {
+    "id": "P004",
+    "language": "tr",
+    "difficulty": "clear",
+    "customer_name": "Zeynep Demir",
+    "customer_email": "zeynep.demir@example.com",
+    "subject": "Para iadem gecikti",
+    "message": "İade ettiğim çantanın 890 TL'si dokuz gündür yatmadı."
+  },
+  {
+    "id": "P005",
+    "language": "en",
+    "difficulty": "difficult",
+    "customer_name": "James Walker",
+    "customer_email": "james.walker@example.com",
+    "subject": "Small reminder",
+    "message": "No hurry, but the 7,300 TL for the bike I returned last month hasn't arrived yet."
+  },
+  {
+    "id": "P006",
+    "language": "en",
+    "difficulty": "clear",
+    "customer_name": "Olivia Reed",
+    "customer_email": "olivia.reed@example.com",
+    "subject": "Toaster doesn't heat",
+    "message": "The toaster from order #112245 (650 TL) lights up but doesn't get warm."
+  },
+  {
+    "id": "P007",
+    "language": "en",
+    "difficulty": "clear",
+    "customer_name": "Daniel Moore",
+    "customer_email": "daniel.moore@example.com",
+    "subject": "Can't sign in",
+    "message": "I reset my password, but the new one doesn't work either."
+  },
+  {
+    "id": "P008",
+    "language": "tr",
+    "difficulty": "difficult",
+    "customer_name": "Ali Çelik",
+    "customer_email": "ali.celik@example.com",
+    "subject": "dogrulama kodu",
+    "message": "giris yaparken kod istiyo ama sms gelmiyo, 1 saattir deniyorum"
+  },
+  {
+    "id": "P009",
+    "language": "en",
+    "difficulty": "clear",
+    "customer_name": "Selin Aydın",
+    "customer_email": "selin.aydin@example.com",
+    "subject": "Change quantity",
+    "message": "I'd like three towels instead of two in order #111350. It hasn't shipped yet."
+  },
+  {
+    "id": "P010",
+    "language": "en",
+    "difficulty": "difficult",
+    "customer_name": "Sophie Turner",
+    "customer_email": "sophie.turner@example.com",
+    "subject": "Refund",
+    "message": "You sent me a size 38 instead of a 43. Just give me my money back. Order #111478."
+  },
+  {
+    "id": "P011",
+    "language": "tr",
+    "difficulty": "clear",
+    "customer_name": "Fatma Şahin",
+    "customer_email": "fatma.sahin@example.com",
+    "subject": "Mükerrer çekim",
+    "message": "112016 numaralı siparişin 320 TL'lik tutarı kartımdan iki defa çekildi."
+  },
+  {
+    "id": "P012",
+    "language": "en",
+    "difficulty": "clear",
+    "customer_name": "Can Yıldız",
+    "customer_email": "can.yildiz@example.com",
+    "subject": "Payment fails",
+    "message": "Checkout says \"try again later\" every time I pay. No money has been taken."
+  },
+  {
+    "id": "P013",
+    "language": "tr",
+    "difficulty": "clear",
+    "customer_name": "Emre Özkan",
+    "customer_email": "emre.ozkan@example.com",
+    "subject": "Paketim nerede?",
+    "message": "Siparişim 10 gün önce teslim edilecekti, hâlâ yok. Sipariş 112518."
+  },
+  {
+    "id": "P014",
+    "language": "tr",
+    "difficulty": "clear",
+    "customer_name": "Elif Arslan",
+    "customer_email": "elif.arslan@example.com",
+    "subject": "Hediye paketi",
+    "message": "Siparişe hediye paketi ve not ekleyebiliyor muyuz?"
+  },
+  {
+    "id": "P015",
+    "language": "tr",
+    "difficulty": "difficult",
+    "customer_name": "Burak Koç",
+    "customer_email": "burak.koc@example.com",
+    "subject": "NEREDE BU KARGO",
+    "message": "2 GÜN GECİKTİ!!! HEMEN CEVAP VERİN!!!"
+  },
+  {
+    "id": "P016",
+    "language": "en",
+    "difficulty": "clear",
+    "customer_name": "Lucas Meyer",
+    "customer_email": "lucas.meyer@example.com",
+    "subject": "Invoice",
+    "message": "Can I get an invoice with my company name for order #113042?"
+  },
+  {
+    "id": "P017",
+    "language": "en",
+    "difficulty": "clear",
+    "customer_name": "Emma Clark",
+    "customer_email": "emma.clark@example.com",
+    "subject": "Return a sweater",
+    "message": "The sweater is nice, but I've changed my mind. How do I send it back? Order #112871."
+  },
+  {
+    "id": "P018",
+    "language": "tr",
+    "difficulty": "clear",
+    "customer_name": "Ayşe Yılmaz",
+    "customer_email": "ayse.yilmaz@example.com",
+    "subject": "Farklı ürün gönderilmiş",
+    "message": "Çaydanlık sipariş ettim, tava geldi. Sipariş numaram 111204."
+  },
+  {
+    "id": "P019",
+    "language": "tr",
+    "difficulty": "difficult",
+    "customer_name": "Mehmet Kaya",
+    "customer_email": "mehmet.kaya@example.com",
+    "subject": "Sorun var",
+    "message": "Olmuyor, yardımcı olur musunuz?"
+  },
+  {
+    "id": "P020",
+    "language": "en",
+    "difficulty": "difficult",
+    "customer_name": "James Walker",
+    "customer_email": "james.walker@example.com",
+    "subject": "Extension cord",
+    "message": "Funny smell and a small flame from the extension cord today. I threw it outside. It cost 150 TL."
+  }
+]

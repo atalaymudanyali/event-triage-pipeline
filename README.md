@@ -1,8 +1,8 @@
 # Event-Driven AI Triage Pipeline
 
-An event-driven microservices pipeline where an AI agent consumes support ticket events from a message broker (Redpanda), classifies and triages them using an LLM (Gemini), and writes structured decisions to a database (Postgres). Includes a React dashboard, Prometheus metrics, and a Grafana dashboard for real-time observability.
+An event-driven microservices pipeline where a consumer reads support ticket events from a message broker (Redpanda), triages them with a fixed three-step LLM pipeline (Gemini), and writes structured decisions to a database (Postgres). Includes a React dashboard, Prometheus metrics, and a Grafana dashboard for real-time observability.
 
-Demonstrates the event-driven architecture pattern used by companies like Trendyol and Hepsiburada, extended with an AI agent as the consumer.
+Demonstrates the event-driven architecture pattern used by companies like Trendyol and Hepsiburada, extended with an LLM pipeline in the consumer.
 
 > **All event data is synthetic and clearly labeled as such.** The project demonstrates the architecture pattern, not real customer data processing.
 
@@ -115,9 +115,9 @@ Two data paths feed the same AI pipeline:
 - **Kafka path** (autonomous): producer → Redpanda → consumer → Postgres
 - **API path** (interactive): frontend → `/api/tickets` → `triage_ticket()` → Postgres
 
-## AI Agent Pipeline
+## LLM Pipeline
 
-The consumer runs a 3-step agent for each support ticket:
+The consumer runs three fixed LLM steps for each support ticket:
 
 1. **Classify** — determines ticket category (7 types) and detects language
 2. **Assess Urgency** — assigns urgency level and suggests an action
@@ -142,12 +142,67 @@ Metrics are exposed at:
 - API: `http://localhost:8000/metrics`
 - Prometheus targets: `http://localhost:9090/targets`
 
+## Measured
+
+The three LLM steps were run on **100 made-up support tickets** (50 Turkish, 50 English; 48 of
+them difficult on purpose: sarcasm, misleading subjects, a prompt injection). One run on
+2026-12-31 with `gemini-3.5-flash-lite`, called from an Apple M5 Pro laptop. Kafka and Postgres
+are not part of these numbers.
+
+| Measure | Result | Always giving the most common answer |
+|---|---|---|
+| Category correct (7 types) | **91 / 100** | 15 / 100 |
+| Urgency correct (4 levels) | **85 / 100** | 43 / 100 |
+| Urgency correct or one level off | 96 / 100 | |
+| Category and urgency both correct | 79 / 100 | |
+| Output matches the schema on the first try | 100 / 100 | |
+| Reply in the customer's language | 100 / 100 | |
+| **Reply claims something the pipeline can't back up** (lower is better) | **37 / 100** | |
+| Reply has a language mistake (lower is better) | 13 / 50 Turkish, 0 / 50 English | |
+| Time per ticket, including retries | median 2.9 s, p95 11.0 s | |
+
+**What the mistakes show**
+
+- **The prompt's gaps matter most.** Where the prompt settles the answer, category was right on
+  49 of 50 tickets and urgency on 48 of 50. Where it doesn't, they fell to 42 and 37 of 50.
+- **All 3 overdue large refunds were rated `medium` instead of `critical`.** The prompt names both
+  "large refunds" (critical) and "refund delays" (medium), and never says how large is large.
+- **Valid output is not the same as a good reply.** Every output passed the schema, yet some
+  replies said an order was cancelled or invented a return policy. The draft prompt gives the
+  model no company facts and never tells it not to promise actions, so replies need a person's
+  approval before they are sent.
+
+**How far to trust this**
+
+- An AI (Claude) wrote the tickets and the answer key, following written
+  [label rules](eval/LABEL_RULES.md) that I reviewed. I labelled the 20 separate practice tickets
+  myself: before seeing the key, I matched it on category for 18 and on urgency for 11, so urgency
+  is partly a matter of opinion.
+- The AI also checked the replies with written [reply rules](eval/REPLY_RULES.md). I checked 11 of
+  them: we agreed on claims for all 11 (some of which we had discussed first) and on language for
+  8. The other 3 had a misspelling I had missed.
+- With 100 tickets the scores are rough: the 95% range is 84–95% for category and 77–91% for
+  urgency. The prompts were not changed for this test.
+- The default model, `gemini-3.6-flash`, wasn't used: its free tier allowed 20 calls a day, enough
+  for 6 tickets.
+
+Every wrong ticket is listed in the [full report](eval/results/final_gemini-3.5-flash-lite_2026-12-31_144013.md). To repeat it:
+
+```bash
+# Needs GEMINI_API_KEY in .env. Makes about 300 calls in 25 minutes or more;
+# if it stops at a daily limit, the same command carries on later.
+GEMINI_MODEL=gemini-3.5-flash-lite uv run --group eval python eval/measure.py run final --rpm 12 --max-calls 400
+uv run --group eval python eval/measure.py report final
+```
+
+The reply check is a separate step by hand: `python3 eval/review.py`.
+
 ## CI/CD
 
 **GitHub Actions** runs lint and tests on every push and pull request to `main`:
 
 - **Lint** — `ruff check` on all Python source and test files
-- **Tests** — 56 unit tests via pytest (models, API endpoints, agent prompts, metrics)
+- **Tests** — 56 unit tests via pytest (models, API endpoints, prompts, metrics)
 
 A local **pre-push git hook** (`scripts/pre-push`) runs the same checks before allowing a push, so broken code never reaches the remote.
 
@@ -159,7 +214,7 @@ src/triage_pipeline/
 ├── models.py      # domain models (events, triage results, intermediate models)
 ├── producer.py    # synthetic event generator + Kafka producer
 ├── consumer.py    # Kafka consumer + retry/DLT + metrics instrumentation
-├── agent.py       # 3-step LLM agent (classify → urgency → draft)
+├── agent.py       # 3-step LLM pipeline (classify → urgency → draft)
 ├── llm.py         # original V0 single-call implementation
 ├── db.py          # Postgres persistence and query helpers
 ├── api.py         # FastAPI REST API + HTTP metrics + SPA serving
@@ -235,7 +290,7 @@ scripts/
 ## Version Roadmap
 
 - **V0** — Core pipeline: produce → consume → triage → store
-- **V1** — Multi-step agent, retry/DLT, FastAPI API
+- **V1** — Multi-step LLM pipeline, retry/DLT, FastAPI API
 - **V2** — Prometheus + Grafana observability
 - **V3** — React frontend dashboard
 - **V4** (current) — Kubernetes deployment via kind

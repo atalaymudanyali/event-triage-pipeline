@@ -1,0 +1,57 @@
+{
+  "F001": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": "bot can't create refund code, we don't have a system yet"
+  },
+  "F002": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F003": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": "wrong promises"
+  },
+  "F005": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": "we don't promise 2fa"
+  },
+  "F006": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F007": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F010": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F013": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F014": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F015": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F016": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  }
+}

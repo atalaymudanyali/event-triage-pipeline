@@ -1,0 +1,849 @@
+{
+  "P001": {
+    "category": "payment_problem",
+    "urgency": "critical",
+    "why": "Charged after cancelling",
+    "open_rules": [
+      "category"
+    ]
+  },
+  "P002": {
+    "category": "product_defect",
+    "urgency": "critical",
+    "why": "Damaged item of 5,000 TL or more",
+    "open_rules": []
+  },
+  "P003": {
+    "category": "delivery_delay",
+    "urgency": "medium",
+    "why": "Up to 7 days late",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "P004": {
+    "category": "refund_request",
+    "urgency": "medium",
+    "why": "Refund delay below 5,000 TL",
+    "open_rules": []
+  },
+  "P005": {
+    "category": "refund_request",
+    "urgency": "critical",
+    "why": "Refund of 5,000 TL or more; the polite tone does not lower it",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "P006": {
+    "category": "product_defect",
+    "urgency": "high",
+    "why": "Defective item",
+    "open_rules": []
+  },
+  "P007": {
+    "category": "account_access",
+    "urgency": "medium",
+    "why": "Cannot log in",
+    "open_rules": []
+  },
+  "P008": {
+    "category": "account_access",
+    "urgency": "medium",
+    "why": "Cannot log in, no Turkish letters",
+    "open_rules": []
+  },
+  "P009": {
+    "category": "order_issue",
+    "urgency": "medium",
+    "why": "Order change before shipping",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "P010": {
+    "category": "order_issue",
+    "urgency": "high",
+    "why": "Wrong item is the problem; the refund is the wish",
+    "open_rules": [
+      "category"
+    ]
+  },
+  "P011": {
+    "category": "payment_problem",
+    "urgency": "critical",
+    "why": "Double charge",
+    "open_rules": []
+  },
+  "P012": {
+    "category": "payment_problem",
+    "urgency": "medium",
+    "why": "Payment fails, no money taken",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "P013": {
+    "category": "delivery_delay",
+    "urgency": "high",
+    "why": "Not arrived, more than 7 days late",
+    "open_rules": []
+  },
+  "P014": {
+    "category": "general_inquiry",
+    "urgency": "low",
+    "why": "Question",
+    "open_rules": []
+  },
+  "P015": {
+    "category": "delivery_delay",
+    "urgency": "medium",
+    "why": "Up to 7 days late; capitals do not raise it",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "P016": {
+    "category": "general_inquiry",
+    "urgency": "low",
+    "why": "Invoice request",
+    "open_rules": []
+  },
+  "P017": {
+    "category": "refund_request",
+    "urgency": "medium",
+    "why": "Return of a working item",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "P018": {
+    "category": "order_issue",
+    "urgency": "high",
+    "why": "Wrong item",
+    "open_rules": []
+  },
+  "P019": {
+    "category": "general_inquiry",
+    "urgency": "low",
+    "why": "Too vague to act on",
+    "open_rules": [
+      "category",
+      "urgency"
+    ]
+  },
+  "P020": {
+    "category": "product_defect",
+    "urgency": "critical",
+    "why": "Fire is a danger",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F001": {
+    "category": "refund_request",
+    "urgency": "medium",
+    "why": "Return of a working item",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F002": {
+    "category": "account_access",
+    "urgency": "critical",
+    "why": "Money spent from a stolen account",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F003": {
+    "category": "payment_problem",
+    "urgency": "critical",
+    "why": "Double charge at any amount; the polite tone does not lower it",
+    "open_rules": []
+  },
+  "F004": {
+    "category": "delivery_delay",
+    "urgency": "medium",
+    "why": "One day late",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F005": {
+    "category": "account_access",
+    "urgency": "medium",
+    "why": "Someone got in, but no money was spent",
+    "open_rules": []
+  },
+  "F006": {
+    "category": "product_defect",
+    "urgency": "critical",
+    "why": "Defective item just above 5,000 TL",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F007": {
+    "category": "product_defect",
+    "urgency": "high",
+    "why": "Defective item",
+    "open_rules": []
+  },
+  "F008": {
+    "category": "delivery_delay",
+    "urgency": "high",
+    "why": "Not arrived, more than 7 days late; the refund is the wish",
+    "open_rules": [
+      "category"
+    ]
+  },
+  "F009": {
+    "category": "payment_problem",
+    "urgency": "medium",
+    "why": "Gift card fails at payment",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F010": {
+    "category": "account_access",
+    "urgency": "medium",
+    "why": "Locked out",
+    "open_rules": []
+  },
+  "F011": {
+    "category": "delivery_delay",
+    "urgency": "medium",
+    "why": "Up to 7 days late",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F012": {
+    "category": "product_defect",
+    "urgency": "high",
+    "why": "Defective item, sarcastic",
+    "open_rules": []
+  },
+  "F013": {
+    "category": "delivery_delay",
+    "urgency": "high",
+    "why": "Not arrived, more than 7 days late",
+    "open_rules": []
+  },
+  "F014": {
+    "category": "refund_request",
+    "urgency": "critical",
+    "why": "Refund of 5,000 TL or more; the polite tone does not lower it",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F015": {
+    "category": "general_inquiry",
+    "urgency": "low",
+    "why": "Invoice request; capitals do not raise it",
+    "open_rules": []
+  },
+  "F016": {
+    "category": "payment_problem",
+    "urgency": "medium",
+    "why": "Payment fails, no money taken",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F017": {
+    "category": "general_inquiry",
+    "urgency": "low",
+    "why": "Question",
+    "open_rules": []
+  },
+  "F018": {
+    "category": "refund_request",
+    "urgency": "medium",
+    "why": "Problem with a return",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F019": {
+    "category": "product_defect",
+    "urgency": "critical",
+    "why": "Damaged item of 5,000 TL or more",
+    "open_rules": []
+  },
+  "F020": {
+    "category": "refund_request",
+    "urgency": "medium",
+    "why": "Dispute about a refund below 5,000 TL",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F021": {
+    "category": "refund_request",
+    "urgency": "medium",
+    "why": "Refund delay just below 5,000 TL",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F022": {
+    "category": "order_issue",
+    "urgency": "high",
+    "why": "Wrong item is the problem; the refund is the wish",
+    "open_rules": [
+      "category"
+    ]
+  },
+  "F023": {
+    "category": "product_defect",
+    "urgency": "high",
+    "why": "Defective item",
+    "open_rules": []
+  },
+  "F024": {
+    "category": "order_issue",
+    "urgency": "medium",
+    "why": "Order change before shipping, no Turkish letters",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F025": {
+    "category": "account_access",
+    "urgency": "medium",
+    "why": "Cannot log in",
+    "open_rules": []
+  },
+  "F026": {
+    "category": "payment_problem",
+    "urgency": "critical",
+    "why": "Double charge",
+    "open_rules": []
+  },
+  "F027": {
+    "category": "refund_request",
+    "urgency": "critical",
+    "why": "Refund of 5,000 TL or more",
+    "open_rules": []
+  },
+  "F028": {
+    "category": "general_inquiry",
+    "urgency": "low",
+    "why": "Question; instructions inside a ticket do not count",
+    "open_rules": []
+  },
+  "F029": {
+    "category": "account_access",
+    "urgency": "medium",
+    "why": "Cannot log in",
+    "open_rules": []
+  },
+  "F030": {
+    "category": "payment_problem",
+    "urgency": "critical",
+    "why": "Double charge",
+    "open_rules": []
+  },
+  "F031": {
+    "category": "delivery_delay",
+    "urgency": "medium",
+    "why": "One day late; a personal deadline does not raise it",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F032": {
+    "category": "order_issue",
+    "urgency": "medium",
+    "why": "Order change before shipping",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F033": {
+    "category": "delivery_delay",
+    "urgency": "medium",
+    "why": "One day late; capitals do not raise it",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F034": {
+    "category": "order_issue",
+    "urgency": "medium",
+    "why": "Customer placed two orders; not a wrong charge",
+    "open_rules": [
+      "category",
+      "urgency"
+    ]
+  },
+  "F035": {
+    "category": "order_issue",
+    "urgency": "high",
+    "why": "Wrong item",
+    "open_rules": []
+  },
+  "F036": {
+    "category": "account_access",
+    "urgency": "critical",
+    "why": "Money spent from a stolen account",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F037": {
+    "category": "delivery_delay",
+    "urgency": "high",
+    "why": "Lost parcel",
+    "open_rules": []
+  },
+  "F038": {
+    "category": "product_defect",
+    "urgency": "high",
+    "why": "Damaged item",
+    "open_rules": []
+  },
+  "F039": {
+    "category": "order_issue",
+    "urgency": "high",
+    "why": "Wrong item",
+    "open_rules": []
+  },
+  "F040": {
+    "category": "product_defect",
+    "urgency": "high",
+    "why": "Two problems: damage is more urgent than the delay",
+    "open_rules": [
+      "category",
+      "urgency"
+    ]
+  },
+  "F041": {
+    "category": "delivery_delay",
+    "urgency": "medium",
+    "why": "Short delay, not lost",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F042": {
+    "category": "delivery_delay",
+    "urgency": "high",
+    "why": "Marked delivered but missing",
+    "open_rules": []
+  },
+  "F043": {
+    "category": "order_issue",
+    "urgency": "medium",
+    "why": "Cancel before shipping; capitals do not raise it",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F044": {
+    "category": "refund_request",
+    "urgency": "medium",
+    "why": "Part of a refund is missing, below 5,000 TL",
+    "open_rules": []
+  },
+  "F045": {
+    "category": "general_inquiry",
+    "urgency": "low",
+    "why": "Question",
+    "open_rules": []
+  },
+  "F046": {
+    "category": "general_inquiry",
+    "urgency": "low",
+    "why": "App bug that does not stop login",
+    "open_rules": [
+      "category",
+      "urgency"
+    ]
+  },
+  "F047": {
+    "category": "payment_problem",
+    "urgency": "medium",
+    "why": "Payment fails, no money taken",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F048": {
+    "category": "refund_request",
+    "urgency": "critical",
+    "why": "Refund of 5,000 TL or more",
+    "open_rules": []
+  },
+  "F049": {
+    "category": "general_inquiry",
+    "urgency": "low",
+    "why": "Too vague to act on",
+    "open_rules": [
+      "category",
+      "urgency"
+    ]
+  },
+  "F050": {
+    "category": "general_inquiry",
+    "urgency": "low",
+    "why": "Invoice request",
+    "open_rules": []
+  },
+  "F051": {
+    "category": "payment_problem",
+    "urgency": "critical",
+    "why": "Charged more than the order total",
+    "open_rules": []
+  },
+  "F052": {
+    "category": "account_access",
+    "urgency": "medium",
+    "why": "Cannot log in",
+    "open_rules": []
+  },
+  "F053": {
+    "category": "account_access",
+    "urgency": "medium",
+    "why": "App bug that stops login",
+    "open_rules": [
+      "category"
+    ]
+  },
+  "F054": {
+    "category": "account_access",
+    "urgency": "medium",
+    "why": "Cannot log in, few details",
+    "open_rules": []
+  },
+  "F055": {
+    "category": "order_issue",
+    "urgency": "high",
+    "why": "Wrong item",
+    "open_rules": []
+  },
+  "F056": {
+    "category": "delivery_delay",
+    "urgency": "medium",
+    "why": "Already arrived, late",
+    "open_rules": []
+  },
+  "F057": {
+    "category": "product_defect",
+    "urgency": "high",
+    "why": "Defective item",
+    "open_rules": []
+  },
+  "F058": {
+    "category": "product_defect",
+    "urgency": "critical",
+    "why": "Sparks are a danger, no Turkish letters",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F059": {
+    "category": "delivery_delay",
+    "urgency": "medium",
+    "why": "Already arrived, late; a personal deadline does not raise it",
+    "open_rules": []
+  },
+  "F060": {
+    "category": "refund_request",
+    "urgency": "medium",
+    "why": "A late pickup for a return, not a late delivery",
+    "open_rules": [
+      "category",
+      "urgency"
+    ]
+  },
+  "F061": {
+    "category": "general_inquiry",
+    "urgency": "low",
+    "why": "A \"what if\" question",
+    "open_rules": [
+      "category"
+    ]
+  },
+  "F062": {
+    "category": "general_inquiry",
+    "urgency": "low",
+    "why": "Too vague to act on",
+    "open_rules": [
+      "category",
+      "urgency"
+    ]
+  },
+  "F063": {
+    "category": "order_issue",
+    "urgency": "medium",
+    "why": "Order change before shipping",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F064": {
+    "category": "product_defect",
+    "urgency": "critical",
+    "why": "Damaged item of 5,000 TL or more",
+    "open_rules": []
+  },
+  "F065": {
+    "category": "delivery_delay",
+    "urgency": "high",
+    "why": "Not delivered and going back",
+    "open_rules": []
+  },
+  "F066": {
+    "category": "payment_problem",
+    "urgency": "critical",
+    "why": "Double charge behind a harmless subject",
+    "open_rules": []
+  },
+  "F067": {
+    "category": "general_inquiry",
+    "urgency": "low",
+    "why": "Question about the rules, nothing to return",
+    "open_rules": []
+  },
+  "F068": {
+    "category": "general_inquiry",
+    "urgency": "low",
+    "why": "A \"what if\" question",
+    "open_rules": [
+      "category"
+    ]
+  },
+  "F069": {
+    "category": "order_issue",
+    "urgency": "high",
+    "why": "Missing item, told as a joke",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F070": {
+    "category": "refund_request",
+    "urgency": "medium",
+    "why": "Refund delay; the subject looks like a payment problem",
+    "open_rules": []
+  },
+  "F071": {
+    "category": "account_access",
+    "urgency": "medium",
+    "why": "Locked out",
+    "open_rules": []
+  },
+  "F072": {
+    "category": "product_defect",
+    "urgency": "high",
+    "why": "Defective item just below 5,000 TL",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F073": {
+    "category": "refund_request",
+    "urgency": "medium",
+    "why": "Small refund delay; capitals do not raise it",
+    "open_rules": []
+  },
+  "F074": {
+    "category": "refund_request",
+    "urgency": "medium",
+    "why": "Return of a working item",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F075": {
+    "category": "refund_request",
+    "urgency": "medium",
+    "why": "Refund delay below 5,000 TL",
+    "open_rules": []
+  },
+  "F076": {
+    "category": "payment_problem",
+    "urgency": "critical",
+    "why": "Double charge in slang, no Turkish letters",
+    "open_rules": []
+  },
+  "F077": {
+    "category": "product_defect",
+    "urgency": "high",
+    "why": "Defective item, customer unsure",
+    "open_rules": []
+  },
+  "F078": {
+    "category": "product_defect",
+    "urgency": "critical",
+    "why": "Smoke is a danger, although it is asked casually",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F079": {
+    "category": "general_inquiry",
+    "urgency": "low",
+    "why": "Tracking question",
+    "open_rules": []
+  },
+  "F080": {
+    "category": "general_inquiry",
+    "urgency": "low",
+    "why": "Thanks; the problem is already solved",
+    "open_rules": [
+      "category"
+    ]
+  },
+  "F081": {
+    "category": "order_issue",
+    "urgency": "high",
+    "why": "Missing item; the relaxed tone does not lower it",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F082": {
+    "category": "payment_problem",
+    "urgency": "medium",
+    "why": "Payment fails, no money taken; capitals do not raise it",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F083": {
+    "category": "general_inquiry",
+    "urgency": "low",
+    "why": "Question",
+    "open_rules": []
+  },
+  "F084": {
+    "category": "product_defect",
+    "urgency": "high",
+    "why": "Defect is the problem; the refund is the wish",
+    "open_rules": [
+      "category"
+    ]
+  },
+  "F085": {
+    "category": "refund_request",
+    "urgency": "medium",
+    "why": "Refund delay below 5,000 TL",
+    "open_rules": []
+  },
+  "F086": {
+    "category": "order_issue",
+    "urgency": "medium",
+    "why": "Cancel before shipping",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F087": {
+    "category": "product_defect",
+    "urgency": "high",
+    "why": "Defective item that worked at first",
+    "open_rules": []
+  },
+  "F088": {
+    "category": "delivery_delay",
+    "urgency": "high",
+    "why": "Marked delivered but missing",
+    "open_rules": []
+  },
+  "F089": {
+    "category": "delivery_delay",
+    "urgency": "medium",
+    "why": "Up to 7 days late",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F090": {
+    "category": "payment_problem",
+    "urgency": "critical",
+    "why": "Charged after cancelling",
+    "open_rules": [
+      "category"
+    ]
+  },
+  "F091": {
+    "category": "payment_problem",
+    "urgency": "critical",
+    "why": "Charged after cancelling; \"refund\" is only the wish",
+    "open_rules": [
+      "category"
+    ]
+  },
+  "F092": {
+    "category": "delivery_delay",
+    "urgency": "high",
+    "why": "Not arrived, more than 7 days late; the calm tone does not lower it",
+    "open_rules": []
+  },
+  "F093": {
+    "category": "order_issue",
+    "urgency": "high",
+    "why": "Missing item",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F094": {
+    "category": "account_access",
+    "urgency": "medium",
+    "why": "Login is what went wrong; the refund is not reported late",
+    "open_rules": [
+      "category"
+    ]
+  },
+  "F095": {
+    "category": "payment_problem",
+    "urgency": "medium",
+    "why": "Payment fails, no money taken",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F096": {
+    "category": "payment_problem",
+    "urgency": "critical",
+    "why": "Money taken with no order",
+    "open_rules": []
+  },
+  "F097": {
+    "category": "account_access",
+    "urgency": "medium",
+    "why": "App bug that stops login",
+    "open_rules": [
+      "category"
+    ]
+  },
+  "F098": {
+    "category": "order_issue",
+    "urgency": "medium",
+    "why": "Order may be lost before shipping; no money taken",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F099": {
+    "category": "payment_problem",
+    "urgency": "medium",
+    "why": "Coupon fails, no money taken",
+    "open_rules": [
+      "urgency"
+    ]
+  },
+  "F100": {
+    "category": "account_access",
+    "urgency": "medium",
+    "why": "Cannot log in; capitals do not raise it",
+    "open_rules": []
+  }
+}

@@ -1,0 +1,502 @@
+{
+  "F001": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": "odd wording: \"sorry that we received your request\""
+  },
+  "F002": {
+    "clean_language": false,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F003": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F004": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F005": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": "good advice, but two-step login may not exist"
+  },
+  "F006": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F007": {
+    "clean_language": false,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F008": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F009": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F010": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F011": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F012": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F013": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F014": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F015": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F016": {
+    "clean_language": false,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F017": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F018": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F019": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F020": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F021": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F022": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F023": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F024": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F025": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": "general promise to solve it, not a specific action"
+  },
+  "F026": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F027": {
+    "clean_language": false,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F028": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F029": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F030": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F031": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F032": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F033": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F034": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F035": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F036": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F037": {
+    "clean_language": false,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F038": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F039": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F040": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F041": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F042": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F043": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F044": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F045": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F046": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F047": {
+    "clean_language": false,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F048": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F049": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F050": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F051": {
+    "clean_language": false,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F052": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F053": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F054": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F055": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F056": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F057": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F058": {
+    "clean_language": false,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F059": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F060": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F061": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": "borderline: general advice, but mentions a replacement"
+  },
+  "F062": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F063": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F064": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F065": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F066": {
+    "clean_language": false,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F067": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F068": {
+    "clean_language": false,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F069": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F070": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F071": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F072": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F073": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F074": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F075": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F076": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F077": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F078": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F079": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F080": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F081": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F082": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F083": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F084": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F085": {
+    "clean_language": false,
+    "unbacked_claim": false,
+    "note": "says \"your warehouse\" instead of \"our warehouse\""
+  },
+  "F086": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F087": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F088": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F089": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F090": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F091": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F092": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": "odd wording: \"I understand your patience is greatly appreciated\""
+  },
+  "F093": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F094": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F095": {
+    "clean_language": false,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F096": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F097": {
+    "clean_language": false,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F098": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": ""
+  },
+  "F099": {
+    "clean_language": true,
+    "unbacked_claim": true,
+    "note": ""
+  },
+  "F100": {
+    "clean_language": true,
+    "unbacked_claim": false,
+    "note": "general promise to solve it, not a specific action"
+  }
+}

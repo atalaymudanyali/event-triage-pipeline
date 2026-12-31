@@ -1,0 +1,50 @@
+{
+  "P001": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Merhaba Ayşe Hanım, iptal etmiş olmanıza rağmen hesabınızdan 510 TL çekildiği için yaşadığınız mağduriyetten ötürü çok üzgünüz. Konuyu acil olarak ilgili ekibimize aktardık, iade işleminizin tamamlanması için en kısa sürede tarafınıza dönüş yapacağız."
+  },
+  "P002": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Sayın Mehmet Kaya, 112390 numaralı siparişinizdeki tabletin hasarlı ulaşmasından dolayı çok üzgünüz. Talebinizi acil koduyla ilgili birimimize ilettik, değişim veya iade süreci için en kısa sürede sizinle iletişime geçeceğiz."
+  },
+  "P003": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Dear Emma, I am truly sorry to hear that your parcel #112633 did not arrive as expected yesterday. I am currently checking its status with our delivery team and will update you as soon as possible."
+  },
+  "P004": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Merhaba Zeynep Hanım, iade ettiğiniz çantanın 890 TL'lik geri ödemesinde yaşanan gecikme için çok üzgünüz. İade sürecinizin en kısa sürede tamamlanması için konuyu hemen finans ekibimize iletiyoruz."
+  },
+  "P005": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Dear James, I apologize for the delay in receiving your 7,300 TL refund for the returned bike. I am currently checking the status of your return with our finance team to ensure your money is credited to your account as soon as possible."
+  },
+  "P006": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Dear Olivia, I am so sorry to hear that the toaster from your order #112245 is not heating up as expected. We understand how disappointing this is and have prioritized your issue so an agent can assist you with a replacement or refund right away."
+  }
+}

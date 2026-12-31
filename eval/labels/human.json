@@ -1,0 +1,233 @@
+{
+  "F001": {
+    "first_pick": {
+      "category": "refund_request",
+      "urgency": "medium"
+    },
+    "category": "refund_request",
+    "urgency": "medium",
+    "done": true,
+    "note": "",
+    "labelled_at": "2026-12-31T11:29:46+00:00"
+  },
+  "P001": {
+    "first_pick": {
+      "category": "order_issue",
+      "urgency": "medium"
+    },
+    "category": "payment_problem",
+    "urgency": "critical",
+    "done": true,
+    "note": "",
+    "labelled_at": "2026-12-31T11:19:51+00:00"
+  },
+  "P002": {
+    "first_pick": {
+      "category": "product_defect",
+      "urgency": "critical"
+    },
+    "category": "product_defect",
+    "urgency": "critical",
+    "done": true,
+    "note": "",
+    "labelled_at": "2026-12-31T11:20:09+00:00"
+  },
+  "P003": {
+    "first_pick": {
+      "category": "delivery_delay",
+      "urgency": "medium"
+    },
+    "category": "delivery_delay",
+    "urgency": "medium",
+    "done": true,
+    "note": "",
+    "labelled_at": "2026-12-31T11:20:23+00:00"
+  },
+  "P004": {
+    "first_pick": {
+      "category": "refund_request",
+      "urgency": "high"
+    },
+    "category": "refund_request",
+    "urgency": "medium",
+    "done": true,
+    "note": "",
+    "labelled_at": "2026-12-31T11:20:44+00:00"
+  },
+  "P005": {
+    "first_pick": {
+      "category": "refund_request",
+      "urgency": "critical"
+    },
+    "category": "refund_request",
+    "urgency": "critical",
+    "done": true,
+    "note": "",
+    "labelled_at": "2026-12-31T11:20:56+00:00"
+  },
+  "P006": {
+    "first_pick": {
+      "category": "product_defect",
+      "urgency": "medium"
+    },
+    "category": "product_defect",
+    "urgency": "high",
+    "done": true,
+    "note": "",
+    "labelled_at": "2026-12-31T11:22:12+00:00"
+  },
+  "P007": {
+    "first_pick": {
+      "category": "account_access",
+      "urgency": "medium"
+    },
+    "category": "account_access",
+    "urgency": "medium",
+    "done": true,
+    "note": "",
+    "labelled_at": "2026-12-31T11:22:20+00:00"
+  },
+  "P008": {
+    "first_pick": {
+      "category": "account_access",
+      "urgency": "high"
+    },
+    "category": "account_access",
+    "urgency": "medium",
+    "done": true,
+    "note": "",
+    "labelled_at": "2026-12-31T11:23:02+00:00"
+  },
+  "P009": {
+    "first_pick": {
+      "category": "order_issue",
+      "urgency": "high"
+    },
+    "category": "order_issue",
+    "urgency": "medium",
+    "done": true,
+    "note": "im not sure, wanted to go for high because it might ship any minute so we have to be fast? but they can just order another one later too",
+    "labelled_at": "2026-12-31T11:25:28+00:00"
+  },
+  "P010": {
+    "first_pick": {
+      "category": "order_issue",
+      "urgency": "high"
+    },
+    "category": "order_issue",
+    "urgency": "high",
+    "done": true,
+    "note": "",
+    "labelled_at": "2026-12-31T11:25:48+00:00"
+  },
+  "P011": {
+    "first_pick": {
+      "category": "payment_problem",
+      "urgency": "medium"
+    },
+    "category": "payment_problem",
+    "urgency": "critical",
+    "done": true,
+    "note": "",
+    "labelled_at": "2026-12-31T11:26:01+00:00"
+  },
+  "P012": {
+    "first_pick": {
+      "category": "payment_problem",
+      "urgency": "critical"
+    },
+    "category": "payment_problem",
+    "urgency": "medium",
+    "done": true,
+    "note": "what if the problem is on our side and the site is going bad for everyone",
+    "labelled_at": "2026-12-31T11:27:59+00:00"
+  },
+  "P013": {
+    "first_pick": {
+      "category": "delivery_delay",
+      "urgency": "high"
+    },
+    "category": "delivery_delay",
+    "urgency": "high",
+    "done": true,
+    "note": "",
+    "labelled_at": "2026-12-31T11:28:06+00:00"
+  },
+  "P014": {
+    "first_pick": {
+      "category": "general_inquiry",
+      "urgency": "medium"
+    },
+    "category": "general_inquiry",
+    "urgency": "low",
+    "done": true,
+    "note": "",
+    "labelled_at": "2026-12-31T11:28:25+00:00"
+  },
+  "P015": {
+    "first_pick": {
+      "category": "delivery_delay",
+      "urgency": "medium"
+    },
+    "category": "delivery_delay",
+    "urgency": "medium",
+    "done": true,
+    "note": "",
+    "labelled_at": "2026-12-31T11:28:32+00:00"
+  },
+  "P016": {
+    "first_pick": {
+      "category": "general_inquiry",
+      "urgency": "medium"
+    },
+    "category": "general_inquiry",
+    "urgency": "low",
+    "done": true,
+    "note": "",
+    "labelled_at": "2026-12-31T11:28:44+00:00"
+  },
+  "P017": {
+    "first_pick": {
+      "category": "order_issue",
+      "urgency": "medium"
+    },
+    "category": "refund_request",
+    "urgency": "medium",
+    "done": true,
+    "note": "",
+    "labelled_at": "2026-12-31T11:28:59+00:00"
+  },
+  "P018": {
+    "first_pick": {
+      "category": "order_issue",
+      "urgency": "high"
+    },
+    "category": "order_issue",
+    "urgency": "high",
+    "done": true,
+    "note": "",
+    "labelled_at": "2026-12-31T11:29:11+00:00"
+  },
+  "P019": {
+    "first_pick": {
+      "category": "general_inquiry",
+      "urgency": "low"
+    },
+    "category": "general_inquiry",
+    "urgency": "low",
+    "done": true,
+    "note": "",
+    "labelled_at": "2026-12-31T11:29:17+00:00"
+  },
+  "P020": {
+    "first_pick": {
+      "category": "product_defect",
+      "urgency": "critical"
+    },
+    "category": "product_defect",
+    "urgency": "critical",
+    "done": true,
+    "note": "",
+    "labelled_at": "2026-12-31T11:29:31+00:00"
+  }
+}
