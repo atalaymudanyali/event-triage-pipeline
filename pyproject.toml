@@ -48,3 +48,6 @@ dev = [
     "pytest>=8.0",
     "ruff>=0.8",
 ]
+eval = [
+    "lingua-language-detector>=2.0",
+]

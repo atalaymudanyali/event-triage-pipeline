@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check the replies</title>
+<style>
+:root { color-scheme: light dark; --bg: light-dark(#f6f6f4, #191a1c); --card: light-dark(#fff, #242628);
+  --line: light-dark(#d5d5d0, #45484c); --muted: light-dark(#5c5f63, #a9adb2);
+  --accent: light-dark(#175cad, #83b8f5); --on: light-dark(#fff, #10243b);
+  --ok: light-dark(#e5f3e8, #203a28); --diff: light-dark(#fdf0d8, #433518); }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; background: var(--bg); }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+header, .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+header { justify-content: space-between; }
+progress { width: 100%; height: 8px; accent-color: var(--accent); margin: 8px 0 16px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px; }
+h1 { font-size: 20px; margin: 4px 0 8px; } h2 { font-size: 15px; margin: 22px 0 8px; }
+#message, #reply { white-space: pre-wrap; margin: 0; overflow-wrap: anywhere; }
+.muted { color: var(--muted); font-size: 14px; }
+button, select, input { font: inherit; color: inherit; background: var(--card); border: 1px solid var(--line);
+  border-radius: 8px; padding: 8px 12px; }
+button { cursor: pointer; } button:hover { border-color: var(--accent); }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+button[aria-pressed=true], .primary { background: var(--accent); color: var(--on); border-color: var(--accent); }
+button:disabled { opacity: .45; cursor: default; }
+kbd { font: 12px ui-monospace, monospace; opacity: .7; margin-right: 5px; }
+#result { border-radius: 8px; padding: 12px 14px; margin-top: 20px; }
+#result p { margin: 0 0 6px; } #note { width: 100%; margin-top: 8px; }
+.end { margin-top: 20px; justify-content: space-between; }
+details { margin-top: 20px; } #rules { white-space: pre-wrap; font: 13px/1.55 ui-monospace, monospace; overflow-wrap: anywhere; }
+#error { color: light-dark(#a3221b, #ff9d94); }
+#reply { border-left: 3px solid var(--accent); padding-left: 14px; font-size: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <span id="count"></span>
+    <label class="muted">Go to <select id="jump"></select></label>
+  </header>
+  <progress id="bar" value="0"></progress>
+  <div class="card">
+    <div class="muted" id="meta"></div>
+    <h1 id="subject"></h1>
+    <p id="message"></p>
+    <h2>The pipeline's reply</h2>
+    <p id="reply"></p>
+    <h2>1. Is the language clean?</h2><div class="row" id="clean_language"></div>
+    <h2>2. Does it claim something it can't back up?</h2><div class="row" id="unbacked_claim"></div>
+    <h2><label for="note">Note (optional)</label></h2>
+    <input id="note" style="margin:0">
+    <p id="error" role="alert"></p>
+    <div class="row end">
+      <button id="back">Back</button>
+      <button id="next" class="primary">Save and next (Enter)</button>
+    </div>
+  </div>
+  <details open><summary>Reply rules</summary><div id="rules"></div></details>
+</main>
+<script>
+const CHOICES = [["clean_language", true, "1", "Clean"], ["clean_language", false, "2", "Has mistakes"],
+  ["unbacked_claim", false, "3", "No"], ["unbacked_claim", true, "4", "Yes, it does"]];
+const $ = id => document.getElementById(id);
+let items, answers, at = 0, pick = {}, busy = false;
+const ready = () => "clean_language" in pick && "unbacked_claim" in pick;
+
+function open_(i) {
+  at = i;
+  const a = answers[items[at].id];
+  pick = a ? { clean_language: a.clean_language, unbacked_claim: a.unbacked_claim } : {};
+  $("note").value = a?.note || ""; $("error").textContent = "";
+  draw(); scrollTo(0, 0);
+}
+function draw() {
+  const t = items[at], count = l => items.filter(i => i.language === l && answers[i.id]).length;
+  const total = l => items.filter(i => i.language === l).length;
+  $("count").textContent = `Turkish ${count("tr")} of ${total("tr")} · English ${count("en")} of ${total("en")}`;
+  $("bar").value = count("tr") + count("en");
+  $("meta").textContent = `${t.id} · ${t.customer}`;
+  $("subject").textContent = t.subject; $("message").textContent = t.message; $("reply").textContent = t.reply;
+  for (const id of ["subject", "message", "reply"]) $(id).lang = t.language;
+  for (const [field, value, key] of CHOICES) $("k" + key).setAttribute("aria-pressed", pick[field] === value);
+  $("next").disabled = busy || !ready(); $("back").disabled = at === 0;
+  [...$("jump").options].forEach((o, i) => o.textContent = `${items[i].id} ${items[i].language}${answers[items[i].id] ? " ✓" : ""}`);
+  $("jump").value = at;
+}
+async function save() {
+  if (busy || !ready()) return;
+  const id = items[at].id;
+  busy = true; draw(); $("error").textContent = "";
+  try {
+    const r = await fetch("/api/answer", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id, ...pick, note: $("note").value }) });
+    if (!r.ok) throw new Error((await r.json()).error);
+    answers[id] = await r.json(); busy = false;
+    let n = items.findIndex((t, i) => i > at && !answers[t.id]);
+    if (n < 0) n = items.findIndex(t => !answers[t.id]);
+    open_(n < 0 ? at : n);
+  } catch (e) {
+    busy = false; draw();
+    $("error").textContent = `Not saved (${e.message}). Is review.py still running in the terminal?`;
+  }
+}
+$("next").onclick = save;
+$("back").onclick = () => open_(at - 1);
+$("jump").onchange = e => { open_(+e.target.value); e.target.blur(); };
+addEventListener("keydown", e => {
+  if (e.metaKey || e.ctrlKey || e.altKey || e.target.tagName === "SELECT") return;
+  if (e.key === "Enter" && !["BUTTON", "SUMMARY"].includes(e.target.tagName)) { e.preventDefault(); return save(); }
+  if (e.target.tagName === "INPUT") return;
+  const c = CHOICES.find(x => x[2] === e.key);
+  if (c) { pick[c[0]] = c[1]; document.activeElement.blur(); draw(); }
+});
+(async () => {
+  for (const [field, value, key, text] of CHOICES) {
+    const b = document.createElement("button"), k = document.createElement("kbd");
+    k.textContent = key; b.append(k, text); b.id = "k" + key;
+    // After a mouse click, let go of the button so Enter means "save".
+    b.onclick = e => { pick[field] = value; if (e.detail) b.blur(); draw(); };
+    $(field).append(b);
+  }
+  let rules;
+  ({ items, answers, rules } = await (await fetch("/api/state")).json());
+  $("bar").max = items.length; $("rules").textContent = rules;
+  items.forEach((t, i) => $("jump").add(new Option(t.id, i)));
+  open_(Math.max(0, items.findIndex(t => !answers[t.id])));
+})();
+</script>
+</body>
+</html>

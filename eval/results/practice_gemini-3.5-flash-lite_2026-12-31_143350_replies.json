@@ -1,0 +1,162 @@
+{
+  "P001": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Ayşe Hanım, iptal ettiğiniz siparişiniz için hesabınızdan ücret çekildiğini duyduğumuz için üzgünüz. Bu durumu en kısa sürede inceleyip iade işleminizi başlatmak üzere konuyu finans departmanımıza acilen aktarıyoruz."
+  },
+  "P002": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "112390 numaralı siparişinizdeki tabletin hasarlı teslim edilmesi adına üzgünüm. Acil olarak durumu ilgili birime aktarıyor ve değişim sürecini başlatmak için sizinle en kısa sürede iletişime geçeceğiz."
+  },
+  "P003": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Hello Emma, I sincerely apologize for the delay with your order #112633 not arriving yesterday as expected. I am checking the current status with our shipping partner right now and will update you shortly."
+  },
+  "P004": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Değersiz Zeynep Demir, İade ettiğiniz çanta için 890 TL tutarındaki geri ödemenizin geciktiğini anlıyorum ve yaşadığınız bu durumdan dolayı üzgünüm. Finans departmanımızla hemen iletişime geçerek işleminizi en kısa sürede sonuçlandıracağız."
+  },
+  "P005": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Hello James, thank you for your patience while we process the 7,300 TL refund for your returned bike. I am looking into your account right now to ensure your funds are returned to you as quickly as possible."
+  },
+  "P006": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I am so sorry to hear that your new toaster from order #112245 is not heating up properly, Olivia. I have routed your request to a support agent who will assist you with a replacement or refund right away."
+  },
+  "P007": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Hello Daniel, I understand how frustrating it is when you cannot access your account after a password reset. I have routed your issue to our technical support team, and we will email you shortly with a temporary login link to restore your access."
+  },
+  "P008": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Ali Bey, giriş yaparken yaşadığınız SMS doğrulama kodu sorunundan dolayı üzgcüz. Durumu inceleyebilmemiz için talebinizi teknik ekibimize yönlendirdik, en kısa sürede sizinle iletişime geçilecektir."
+  },
+  "P009": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I understand you would like to update the quantity of towels in your order #111350 to three. I have routed your request to our support team to make this change for you before shipment."
+  },
+  "P010": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Dear Sophie, I sincerely apologize for sending you the wrong size for order #111478. I have initiated your refund process immediately and will ensure this mistake is not repeated."
+  },
+  "P011": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "112016 numaralı siparişinizde yaşanan mükerrer çekim problemi için çok özür dileriz. Durumu derhal finans departmanımıza aktardık ve fazla çekilen tutarın kartınıza iade süreci başlatılmıştır."
+  },
+  "P012": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I am sorry for the inconvenience you are experiencing with your payment during checkout. I have routed your issue to our technical support team to investigate the system error and we will get back to you shortly."
+  },
+  "P013": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Emre Bey, 112518 numaralı siparişinizin teslimatında yaşanan gecikme için içtenlikle özür dileriz. Durumu derhal kargo firmasıyla görüşerek paketinizin size en kısa sürede ulaşmasını sağlayacağım."
+  },
+  "P014": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Merhaba Elif Hanım, siparişlerinize hediye paketi ve özel not eklemekten memnuniyet duyarız. Ödeme adımında bu taleplerinizi belirtebilirsiniz, iyi alışverişler dileriz."
+  },
+  "P015": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Yaşadığınız aksaklık için içtenlikle özür dileriz, kargonuzun durumunu acilen kontrol edip en kısa sürede sizinle iletişime geçeceğiz."
+  },
+  "P016": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Hello Lucas, I would be happy to help you update the billing details for order #113042 with your company name. I have forwarded your request to our billing department, and your updated invoice will be emailed to you shortly."
+  },
+  "P017": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Hello Emma, I understand you would like to return the sweater from order #112871. You can easily start your return process by logging into your account on our website and generating a free return shipping label."
+  },
+  "P018": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Ayşe Hanım, 111204 numaralı siparişinizde çaydanlık yerine tava gönderildiğini öğrendiğimiz için üzgünüz. Yanlış ürün sorununu hemen çözmek ve doğru ürünü size ulaştırmak için süreci başlattık."
+  },
+  "P019": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Yaşadığınız aksaklık için üzgğnüz, size yardımcı olabilmemiz için lütfen karşılaştığınız sorunla ilgili daha fazla detay paylaşabilir misiniz?"
+  },
+  "P020": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "We are extremely concerned to hear about the dangerous issue with your extension cord, and we are glad you are safe. We have immediately escalated your case to our quality control team and will contact you shortly regarding a full refund."
+  }
+}

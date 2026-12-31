@@ -1,0 +1,802 @@
+{
+  "F001": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Ayşe Hanım, 671538 numaralı siparişinizdeki halı için iade talebinizi aldığımız için üzgünüz. Orijinal paketi bozulmadığı sürece iade işleminizi memnuniyetle başlatabiliriz; size ilettiğimiz iade kargo kodu ile ürünü bize gönderebilirsiniz."
+  },
+  "F002": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Yaşadığınız bu talihsiz durum için çok üzgörüz, Mehmet Bey; güvenliğiniz bizim için en öncelikli konudur. Hesabınızı güvenceye almak ve izinsiz yapılan 8.400 TL'lik işlemle ilgili incelemeyi başlatmak adına talebinizi derhal ilgili birimimize aktarıyoruz."
+  },
+  "F003": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Yaşadığınız bu mükerrer çekim sorunu için çok özür dileriz. Konuyu derhal finans departmanımıza aktarıyoruz ve 45 TL'lik tutarın iadesini en kısa sürede gerçekleştirip sizi bilgilendireceğiz."
+  },
+  "F004": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Hello Emma, I understand your concern regarding the delay with order #169437, especially since it was expected yesterday. I am personally looking into the tracking status with our shipping partner to get your package to you as soon as possible."
+  },
+  "F005": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Yaşadığınız bu güvenlik endişesi için üzgünüz. Hesabınızı korumak adına şifrenizi derhal değiştirmenizi ve iki aşamalı doğrulamayı etkinleştirmenizi öneririz, güvenlik ekibimiz durumu incelemektedir."
+  },
+  "F006": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Değerli Fatma Hanım, 318874 numaralı siparişinizdeki kahve makinesinin çalışmadığını duymaktan üzüntü duydum. Yaşadığınız bu aksaklığı gidermek için ürün değişimi veya iade süreci konusunda size hemen yardımcı olacağım."
+  },
+  "F007": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Emre Bey, 146385 numaralı siparişinizdeki kulaklığın sol tarafında yaşanan bu olumsuzluk için üzgönüz. Ürününüzü en kısa sürede inceleyip değişim veya iade işlemini başlatmak üzere talebinizi uzman ekibimize yönlendirdik."
+  },
+  "F008": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Dear James Walker, I sincerely apologize for the delay with your order #608834 and understand your frustration. I have immediately processed your refund request, and the funds will appear in your account shortly."
+  },
+  "F009": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I am so sorry to hear that you encountered a zero balance error with your 500 TL gift card at checkout. I have escalated this issue to our finance team to investigate and restore your correct balance immediately."
+  },
+  "F010": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Hesabınızın askıya alındığını duyduğum için üzgünüm Elif Hanım. Güvenlik ve erişim kontrolü için durumunuzu incelemeye aldım, en kısa sürede sizinle iletişime geçeceğiz."
+  },
+  "F011": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Hello Daniel, I completely understand your frustration regarding the delay of order #878341, and I apologize for the inconvenience. I have routed your case to our logistics team so we can provide you with an exact delivery update as soon as possible."
+  },
+  "F012": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "We are very sorry to hear that your lamp from order #784560 is turning off by itself, as this is certainly a defect and not an intended feature. We definitely offer lamps that stay on continuously, and our support team will reach out to you shortly to arrange a replacement."
+  },
+  "F013": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "205563 numaralı siparişinizin teslimatında yaşanan gecikme için içtenlikle özür dileriz. Durumu acilen kargo firmasıyla görüşerek en kısa sürede size bilgi sağlayacağız."
+  },
+  "F014": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Merhaba Ayşe Hanım, iade ettiğiniz koltuğa ait 9.750 TL'lik ödemenizin yatırılmadığını duyduğumuza üzüldük ve durumu hemen finans departmanımıza aktararak sizin için kontrol ediyoruz. En kısa sürede tarafınıza bilgilendirme yapacağız."
+  },
+  "F015": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Merhaba Mehmet Bey, 322167 numaralı siparişinize ait faturanız muhasebe işlemlerinize yetişmesi için acilen e-posta adresinize gönderilmiştir. Yaşadığınız yoğunlukta size hızlıca yardımcı olabildiğimiz için memnuniyet duyarız."
+  },
+  "F016": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Yaşadığınız ödeme problemi için üzgūnüz, sorunu inceleyebilmemiz için ilgili birimimize yönlendirdik ve en kısa sürede sizinle iletişime geçeceğiz."
+  },
+  "F017": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Merhaba Ali Bey, müşteri hizmetlerimiz hafta içi her gün 09:00 - 18:00 saatleri arasında hizmet vermektedir. Hafta sonları maalesef telefonla destek veremiyoruz ancak sorularınızı e-posta yoluyla iletebilirsiniz."
+  },
+  "F018": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Yaşadığınız aksaklık için üzgünüm, hemen yeni bir iade kodu oluşturarak sizinle e-posta yoluyla paylaşıyorum. Ürününüzü bu yeni kod ile kolayca gönderebilirsiniz."
+  },
+  "F019": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Emre Bey, 690148 numaralı siparişinizdeki telefonun ekranının kırık çıkmasından dolayı çok üzgünüz. Kurye tutanağınızla birlikte durumu hemen ilgili departmanımıza ilettik ve değişim sürecinizi öncelikli olarak başlatıyoruz."
+  },
+  "F020": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Değerli Elif Hanım, iadenizin reddedilmesiyle ilgili yaşadığınız üzüntü ve mağduriyeti anlıyoruz, konuyu incelemek üzere talebinizi ilgili departmana yönlendirdik."
+  },
+  "F021": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Dear Sophie, I sincerely apologize for the delay regarding your refund for order #258017. I am escalating this to our finance team immediately to ensure your 4,900 TL is returned to your account as soon as possible."
+  },
+  "F022": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "663402 numaralı siparişinizde yaşanan bu karışıklık için çok özür dileriz. İade sürecinizi hemen başlatıyor ve ücret iadenizi en kısa sürede hesabınıza yansıtıyoruz."
+  },
+  "F023": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I am so sorry to hear that your new kettle from order #467902 is leaking, and I understand how frustrating this must be. I have escalated this issue to our support team so we can arrange a prompt replacement or refund for you."
+  },
+  "F024": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Merhaba Ayşe Hanım, 771204 ve 771209 numaralı siparişlerinizin tek paket olarak gönderilmesi için ilgili departmana talebinizi ilettim. Siparişleriniz henüz hazırlık aşamasında olduğu için bu isteğinizi yerine getirmekten memnuniyet duyarız."
+  },
+  "F025": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Merhaba Mehmet Bey, şifre sıfırlama e-postasını alamadığınızı duyduğumuz için üzgünüz ve yaşadığınız bu aksaklığı gidermek için talebinizi hemen ilgili uzman ekibimize yönlendiriyoruz. En kısa sürede sizinle iletişime geçerek hesabınıza erişmenizi sağlayacağız."
+  },
+  "F026": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I am so sorry to hear about the double charge on your account for order #865530. I have escalated this payment issue to our finance team immediately to ensure the extra payment is refunded to your card as soon as possible."
+  },
+  "F027": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Zeynep Hanım, 415092 numaralı siparişinize ait 22.000 TL'lik iade işleminizin gecikmesinden dolayı üzgunyüz ve konuyu finans departmanımıza acilen ilettik."
+  },
+  "F028": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Hello Emma, thank you for reaching out to us! Currently, we do not offer gift wrapping services, but we will certainly consider adding this feature in the future."
+  },
+  "F029": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Hesabınızı yanlışlıkla kapattığınız için üzgünüz, bu durumun yarattığı aksaklığı anlıyoruz. Hesabınızın yeniden etkinleştirilmesi talebinizi ilgili ekibe ilettik ve en kısa sürede sizinle iletişime geçeceğiz."
+  },
+  "F030": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Fatma Hanım, 298114 numaralı siparişinizde kartınızdan mükerrer çekim yapıldığını üzülerek öğrendim. Bu durumu derhal finans departmanımıza aktararak fazla çekilen tutarın iadesi için gerekli süreci başlattım."
+  },
+  "F031": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Emre Bey, 519083 numaralı siparişinizin düğününüz öncesinde yetişmesi için ilgili şubeyle hemen iletişime geçiyor ve durumu aciliyetle çözüyoruz."
+  },
+  "F032": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Değerli Elif Hanım, 390772 numaralı siparişinizdeki beden değişikliği talebinizi ilgili departmana ilettim ve kargoya verilmeden düzenleme yapılması için süreci hızla başlattık. Gelişmeler hakkında sizi en kısa sürede bilgilendireceğiz."
+  },
+  "F033": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Burak Bey, 426650 numaralı siparişinizin gecikmesinden dolayı yaşadığınız hayal kırıklığını çok iyi anlıyoruz ve bu durumdan ötürü içtenlikle özür dileriz. Sorununuzu acilen inceleyip kargo sürecini hızlandırmak için hemen ilgili birimimizle iletişime geçiyoruz."
+  },
+  "F034": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Hello James, I understand you accidentally placed duplicate orders due to a slow page load. I have successfully canceled order #420552 for you, and order #420551 will be processed as normal."
+  },
+  "F035": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Merhaba Ayşe Hanım, 481223 numaralı siparişinizde yaşanan bu karışıklık için çok özür dileriz. Yanlış gelen ürünün iade sürecini başlatarak doğru ürün olan siyah spor ayakkabınızı en kısa sürede adresinize kargolayacağız."
+  },
+  "F036": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "We are very sorry to hear about this security breach, and we understand how alarming this must be. We have immediately escalated your case to our security team to secure your account and investigate the unauthorized orders."
+  },
+  "F037": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "845027 numaralı siparişinizin kargo şubesinde yaşattığı aksaklık ve yaşadığınız mağduriyet için çok üzgönüm. Konuyu derhal araştırabilmemiz adına lojistik ekibimizle iletişime geçtik ve en kısa sürede sizinle bilgi paylaşacağız."
+  },
+  "F038": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Zeynep Hanım, 803316 numaralı siparişinizdeki bardakların kırık ulaşmasından dolayı çok üzgünüz. İncelemeyi hızlandırmak için lütfen fotoğrafları bizimle paylaşın; hemen yeni ürün gönderimi veya iade sürecini başlatalım."
+  },
+  "F039": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I am so sorry to hear that you received the wrong curtains for order #284650. I have arranged for the correct navy pair to be dispatched to you immediately."
+  },
+  "F040": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "We are very sorry to hear that your order #641179 arrived late and with a shattered picture frame. We understand how disappointing this is and are arranging a replacement for you right away."
+  },
+  "F041": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I completely understand your frustration about missing the delivery for order #274196 while at work. I have contacted our courier partner to request an earlier re-delivery attempt for you."
+  },
+  "F042": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Ali Bey, 734906 numaralı siparişinizin teslim edildi görünmesine rağmen size ulaşmamış olmasından dolayı üzgünüm. Konuyu derhal kargo firmasıyla görüşerek incelemeye alıyor ve en kısa sürede sizinle iletişime geçiyoruz."
+  },
+  "F043": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Değerli Fatma Hanım, 844091 numaralı siparişinizin iptal işlemi için talebinizi aldık ve hızla işleme koyuyoruz. Ücret iadeniz en kısa sürede gerçekleştirilecektir."
+  },
+  "F044": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I understand your concern regarding the partial refund for order #703815, and I apologize for the confusion. I have forwarded your case to our finance team to investigate the remaining 150 TL and will ensure you receive an update shortly."
+  },
+  "F045": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Hello Lucas, thank you for your interest in our products! Yes, we do deliver to Cyprus, and the shipping cost for your table will be calculated automatically at checkout based on your exact delivery address."
+  },
+  "F046": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I am so sorry to hear that you are experiencing issues with the app closing when checking your order history. While I am glad the website is working for you in the meantime, I have forwarded this technical issue to our team to get it resolved quickly."
+  },
+  "F047": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Yaşadığınız ödeme problemi için üzgönüm, kartınızdan herhangi bir çekim yapılmadığından emin olabilirsiniz. Alternatif bir ödeme yöntemi denemeniz veya durumu incelememiz için talebinizi uzman ekibimize yönlendiriyorum."
+  },
+  "F048": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Dear James Walker, I sincerely apologize for the delay regarding your refund for order #829360. I have escalated this issue to our finance team to ensure the 18,500 TL is processed and transferred to your account as soon as possible."
+  },
+  "F049": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "We are very sorry to hear that your product is not working properly. Could you please provide a few more details or a photo of the issue so we can assist you right away?"
+  },
+  "F050": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Merhaba Elif Hanım, 156249 numaralı siparişinize ait faturanızı muhasebe işlemleriniz için hemen e-posta adresinize gönderiyorum. Başka bir ihtiyacınız olursa yardımcı olmaktan memnuniyet duyarız."
+  },
+  "F051": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Burak Bey, 509947 numaralı siparişinizde yaşadığınız tutar uyuşmazlığı için çok üzgênüz. Konuyu derhal finans departmanımıza aktardık ve inceleyerek en kısa sürede tarafınıza bilgi sunacağız."
+  },
+  "F052": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Hello Daniel, I understand how frustrating it is to be locked out of your account due to an outdated phone number. I have routed your request to our support team, and an agent will help you securely update your contact information shortly."
+  },
+  "F053": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I am so sorry for the frustration you are experiencing with accessing your account through both our app and website. I have escalated this technical issue to our support team, and we will contact you shortly with a solution."
+  },
+  "F054": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I understand how frustrating it is when you cannot access your account, especially when you are certain the password is correct. I have routed your request to our support team so we can reset your access securely and help you log in as soon as possible."
+  },
+  "F055": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I am so sorry to hear that you received the wrong items in your package for order #175529. We understand how disappointing this is and our team is working quickly to sort this out and get your coffee grinder to you as soon as possible."
+  },
+  "F056": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Dear Lucas, I sincerely apologize for the delay with your order #310825 and understand your frustration regarding the five-day wait. I have forwarded your inquiry to our logistics team to investigate the exact cause of this shipping delay."
+  },
+  "F057": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I am so sorry to hear that the zipper on your backpack broke on the very first use for order #239051. I have forwarded your case to our support team so we can promptly arrange a replacement or refund for you."
+  },
+  "F058": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Yaşadığınız bu tehlikeli durum için çok üzgönüz ve güvenliğiniz bizim için en öncelikli konudur. Ürünü kesinlikle tekrar fişe takmayın; konuyu derhal teknik ekibimize ilettik ve iade/değişim süreci için sizinle en kısa sürede iletişime geçeceğiz."
+  },
+  "F059": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Kızınızın doğum günü için yaşanan gecikmeden dolayı çok üzgünüz, 357218 numaralı siparişinizle ilgili telafi sürecini başlatmak için durumu hemen ilgili birime aktarıyorum."
+  },
+  "F060": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I am so sorry to hear that the courier failed to pick up your jacket for order #394482 on Monday. I have escalated this issue to our logistics team and will arrange a new pickup time for you right away."
+  },
+  "F061": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Hello Olivia, we recommend checking the parcel in front of the delivery personnel and refusing it immediately if any damage is found so we can process a replacement for you. Please let us know if you need any further assistance with your order."
+  },
+  "F062": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Merhaba Zeynep Hanım, talebiniz alınmıştır ve müşteri hizmetleri ekibimiz en kısa sürede sizinle iletişime geçerek yardımcı olacaktır."
+  },
+  "F063": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Ali Bey, 730415 numaralı siparişinizin henüz kargoya verilmemiş olması bu aşamada büyük bir şans; teslimat adresinizi hemen güncelliyorum."
+  },
+  "F064": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Dear Daniel Moore, we sincerely apologize for the damaged laptop and crushed box from order #951027. We have escalated your case to our priority support team to arrange an immediate replacement and pickup."
+  },
+  "F065": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I am so sorry to hear that your order #763350 was returned without a proper delivery attempt, especially since you still want the item. I have escalated this issue to our shipping team and will make sure a representative contacts you shortly to arrange a redelivery."
+  },
+  "F066": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Merhaba Fatma Hanım, 227680 numaralı siparişinizle ilgili yaşadığınız mükerrer çekim sorunu için üzgőnüz. Durumu derhal finans departmanımıza aktardım ve inceleme başlatarak en kısa sürede tarafınıza bilgi vereceğiz."
+  },
+  "F067": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Thank you for reaching out to us! You have 30 days from the date of purchase to return any items if you change your mind, provided they are unused and in their original packaging."
+  },
+  "F068": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Merhaba Emre Bey, süpürgenizin garanti süresi faturatarihinden itibaren 2 yıldır ve ileride olası bir sorunda doğrudan yetkili servislerimize başvurabilirsiniz. Cihazınızı uzun yıllar sorunsuz kullanmanızı dileriz."
+  },
+  "F069": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "We sincerely apologize for the missing dumbbell in your order #336718 and appreciate your humor while we resolve this issue. We are shipping the second dumbbell to you immediately so you can train both arms."
+  },
+  "F070": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Elif Hanım, iade sürecinizin üzerinden 12 gün geçtiğini ve 780 TL'lik iadenizi beklediğinizi anlıyorum. Konuyu hemen finans departmanımıza ilettim ve en kısa sürede tarafınıza bilgi verilecektir."
+  },
+  "F071": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I understand how frustrating it is to be locked out of your account, and I would be happy to help you regain access. Please click the \"Forgot Password\" link on the login page to receive a secure reset link and unlock your account."
+  },
+  "F072": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Dear Emma, I am very sorry to hear about the dead pixels on your new monitor for order #126493. We understand how frustrating this is, and I have escalated your case to our technical team to arrange an immediate replacement."
+  },
+  "F073": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Dear James Walker, we sincerely apologize for the frustration regarding your refund and understand your concerns. We are urgently investigating the status of your 120 TL return for the mug and will update you shortly."
+  },
+  "F074": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Hello Olivia, I understand that the shoes from order #182604 are too small, and we would be happy to help you process a return and refund. Please use the return label included in your package to send them back to us."
+  },
+  "F075": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Hello Daniel, I completely understand your frustration regarding the delayed refund for order #546971. I am escalating this to our finance team immediately to ensure your 399 TL is credited to your account as soon as possible."
+  },
+  "F076": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Yaşadığınız mükerrer çekim problemi için çok özür dileriz. Durumu derhal finans departmanımıza ilettik ve fazla tutarın hesabınıza iade süreci başlatılmıştır."
+  },
+  "F077": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Ayşe Hanım, blenderınızdan gelen ses ve bıçak sorunu için üzgünüz; ilk kez kullanıyor olsanız da bu normal bir durum değildir. Ürününüzü inceleyebilmemiz için lütfen en kısa sürede bizimle iletişime geçin."
+  },
+  "F078": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "We are extremely concerned to hear about your experience with the power bank, and we are glad you unplugged it immediately. We are escalating this safety issue to our technical team right away and will contact you shortly to arrange a replacement."
+  },
+  "F079": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Hello Sophie, thank you for reaching out regarding your order #887703 placed this morning. You will receive an email with the tracking link as soon as your package has been prepared and shipped."
+  },
+  "F080": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Değerli Mehmet Bey, ürününüzün size sağlam bir şekilde ulaştığına sevindik. Güzel günlerde kullanmanızı diler, her zaman yardımcı olmaktan memnuniyet duyarız."
+  },
+  "F081": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Zeynep Hanım, güzel dilekleriniz ve anlayışınız için çok teşekkür ederiz. 518830 numaralı siparişinizdeki eksik kitabın temin edilmesi ve tarafınıza gönderilmesi için hemen inceleme başlattık."
+  },
+  "F082": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "We sincerely apologize for the frustration you experienced while trying to complete your payment, and we completely understand your anger over wasting your evening. Our technical team has been alerted, and we are looking into the checkout issue immediately to get this resolved for you."
+  },
+  "F083": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Gri renk yemek sandalyesi için gösterdiğiniz ilgiye teşekkür ederiz. Ürünümüzün stokları yakında yenilenecektir ve sayfa üzerindeki \"Gelince Haber Ver\" butonunu kullanarak stoklar güncellendiğinde ilk siz haberdar olabilirsiniz."
+  },
+  "F084": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "We are very sorry to hear that your desk fan from order #572216 stopped working so quickly. We have initiated your refund process and will make sure this is resolved for you promptly."
+  },
+  "F085": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Fatma Hanım, 937145 numaralı siparişinize ait 640 TL'lik iade işleminizin deponuza ulaştığını görüyoruz ve gecikme için özür dileriz. İadenizin hesabınıza yatırılması için finans departmanımızla hemen iletişime geçiyor, süreci sizin için hızlandırıyoruz."
+  },
+  "F086": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Hello Emma, I understand you would like to cancel your order #612087 and I have successfully processed this request for you since it is still in the preparation stage. You will receive a confirmation email regarding your refund shortly."
+  },
+  "F087": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Yaşadığınız bu talihsiz durum için çok üzgünüz; ürününüzün kalite kontrolü ve değişimi için konuyu derhal uzman ekibimize yönlendiriyorum."
+  },
+  "F088": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I am so sorry to hear that your order #453098 was marked as delivered but not received, especially since you were home. I have routed your case to our logistics team and an agent will investigate this with the carrier immediately."
+  },
+  "F089": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Değerli müşterimiz Elif Arslan, 592761 numaralı siparişinizin gecikmesinden dolayı özür dileriz. Kargo firmasıyla iletişime geçilerek durum acilen incelenmekte olup, en kısa sürede tarafınıza bilgi verilecektir."
+  },
+  "F090": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I sincerely apologize for the unauthorized charges of 79 TL in April and May, despite your Plus membership cancellation in March. I have immediately escalated this payment issue to our finance team for a prompt investigation and refund."
+  },
+  "F091": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Dear Daniel Moore, I sincerely apologize for the unexpected charge of 640 TL on your cancelled order #718263. I have escalated this issue to our finance team as critical, and we will ensure your refund is processed promptly."
+  },
+  "F092": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I sincerely apologize for the significant delay with your order #981472, and I understand your patience is greatly appreciated. I am escalating this to our logistics team immediately to locate your package and provide you with an update as soon as possible."
+  },
+  "F093": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I am so sorry to hear that your charger was missing from order #550194. I have promptly arranged for the missing item to be shipped to you, and we will email you the tracking details shortly."
+  },
+  "F094": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I understand how concerning it is to experience login issues after having your account for years, especially when checking a refund. I am routing your request to our support team so we can securely locate your account details and resolve this for you immediately."
+  },
+  "F095": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Yaşadığınız ödeme problemi için üzgênüz; teknik ekibimiz sorunu incelemek üzere bilgilendirilmiştir. Alternatif bir ödeme yöntemi denemenizi rica eder, en kısa sürede sizinle iletişime geçeceğiz."
+  },
+  "F096": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I am so sorry for the stress and frustration caused by this payment error, Mr. Meyer. I have immediately escalated this issue to our finance and technical teams to track your 899 TL transaction and ensure your order is created right away."
+  },
+  "F097": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Yaşadığınız giriş sorunu için üzgunoassayız, bu durumun işinizi ne kadar aksattığını anlıyoruz. Teknik ekibimiz hesabınızı incelemek üzere bilgilendirilmiştir ve en kısa sürede sizinle iletişime geçilecektir."
+  },
+  "F098": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Hello Emma, I understand your concern regarding order #907316 disappearing from your history and will check its status right away. I am investigating this issue with our payment and system teams to ensure your order is processed correctly."
+  },
+  "F099": {
+    "ticket_language": "en",
+    "detected": "en",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "I am sorry for the trouble you are experiencing with the WELCOME10 coupon code at checkout. I have checked the promotion and refreshed the system so you should now be able to apply the discount successfully before completing your payment."
+  },
+  "F100": {
+    "ticket_language": "tr",
+    "detected": "tr",
+    "confidence": 1.0,
+    "needs_human": false,
+    "human_says_ok": null,
+    "reply": "Yaşadığınız erişim sorunundan dolayı özür dileriz, hesabınıza güvenle tekrar giriş yapabilmeniz için durumu hemen uzman ekibimize aktarıyoruz. En kısa sürede sizinle iletişime geçerek sorunu çözeceğiz."
+  }
+}
