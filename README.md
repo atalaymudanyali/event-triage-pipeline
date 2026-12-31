@@ -202,7 +202,7 @@ The reply check is a separate step by hand: `python3 eval/review.py`.
 **GitHub Actions** runs lint and tests on every push and pull request to `main`:
 
 - **Lint** — `ruff check` on all Python source and test files
-- **Tests** — 56 unit tests via pytest (models, API endpoints, prompts, metrics)
+- **Tests** — 59 tests via pytest (models, API endpoints, prompts, metrics, consumer retries)
 
 A local **pre-push git hook** (`scripts/pre-push`) runs the same checks before allowing a push, so broken code never reaches the remote.
 

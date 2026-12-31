@@ -2,7 +2,7 @@ import json
 import logging
 import time
 
-from confluent_kafka import Consumer, KafkaError, Producer
+from confluent_kafka import Consumer, KafkaError, Producer, TopicPartition
 from prometheus_client import start_http_server
 
 from triage_pipeline.agent import triage_ticket
@@ -31,12 +31,16 @@ def _send_to_dlt(producer: Producer, event: SupportTicketEvent, error: str):
         {"event": event.model_dump(), "error": error},
         ensure_ascii=False,
     )
+    failures = []
     producer.produce(
         topic=settings.kafka_dlt_topic,
         key=event.event_id,
         value=value.encode("utf-8"),
+        on_delivery=lambda err, _msg: failures.append(err) if err else None,
     )
-    producer.flush(timeout=5)
+    if producer.flush(timeout=5) or failures:
+        # Stop before the offset is committed, so the ticket is read again after a restart.
+        raise RuntimeError(f"[{event.event_id[:8]}] Could not write to the dead-letter topic")
     logger.warning("[%s] Sent to dead-letter topic: %s", event.event_id[:8], error)
 
 
@@ -103,6 +107,10 @@ def main():
                         "[%s] LLM error (attempt %d/%d): %s",
                         event.event_id[:8], retries, settings.max_retries, e,
                     )
+                    time.sleep(2**retries)
+                    # poll() has already moved on, so go back to read this ticket again.
+                    # Without this, the next ticket's commit would skip it for good.
+                    consumer.seek(TopicPartition(msg.topic(), msg.partition(), msg.offset()))
                 continue
 
             retry_counts.pop(event.event_id, None)
